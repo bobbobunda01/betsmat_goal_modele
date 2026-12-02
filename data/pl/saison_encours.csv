@@ -109,3 +109,14 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1557472,Premier League,2026,2026-11-22,Hull City,Brighton,2,0,0,0,H
 1557473,Premier League,2026,2026-11-22,Liverpool,Manchester United,4,0,2,0,H
 1557469,Premier League,2026,2026-11-23,Brentford,Everton,4,0,2,0,H
+1557485,Premier League,2026,2026-11-27,Nottingham Forest,Chelsea,3,2,1,0,H
+1557484,Premier League,2026,2026-11-28,Manchester United,Brentford,0,4,0,2,A
+1557483,Premier League,2026,2026-11-28,Leeds,Coventry,3,0,2,0,H
+1557482,Premier League,2026,2026-11-28,Ipswich,Aston Villa,2,2,1,2,D
+1557480,Premier League,2026,2026-11-29,Everton,Liverpool,1,1,1,1,D
+1557481,Premier League,2026,2026-11-29,Fulham,Bournemouth,1,2,1,1,A
+1557478,Premier League,2026,2026-11-29,Brighton,Newcastle,0,1,0,1,A
+1557479,Premier League,2026,2026-11-29,Crystal Palace,Hull City,2,3,0,1,A
+1557486,Premier League,2026,2026-11-29,Sunderland,Tottenham,0,2,0,1,A
+1557477,Premier League,2026,2026-11-29,Arsenal,Manchester City,2,2,1,1,D
+1557491,Premier League,2026,2026-12-01,Coventry,Ipswich,2,0,1,0,H

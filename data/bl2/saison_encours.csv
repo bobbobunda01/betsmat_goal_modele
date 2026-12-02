@@ -107,3 +107,12 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1576237,bundesliga_2,2026,2026-11-22,1. FC Kaiserslautern,Dynamo Dresden,2,2,1,2,D
 1576238,bundesliga_2,2026,2026-11-22,Karlsruher SC,VfL Osnabrück,0,0,0,0,D
 1576234,bundesliga_2,2026,2026-11-22,Energie Cottbus,Hertha BSC,0,4,0,1,A
+1576242,bundesliga_2,2026,2026-11-27,VfL Bochum,SV Darmstadt 98,2,0,0,0,H
+1576245,bundesliga_2,2026,2026-11-27,1. FC Heidenheim,1. FC Nürnberg,3,1,1,1,H
+1576246,bundesliga_2,2026,2026-11-28,Hertha BSC,Karlsruher SC,4,0,1,0,H
+1576249,bundesliga_2,2026,2026-11-28,Dynamo Dresden,FC St. Pauli,2,1,0,0,H
+1576247,bundesliga_2,2026,2026-11-28,Holstein Kiel,1. FC Kaiserslautern,3,0,0,0,H
+1576250,bundesliga_2,2026,2026-11-28,VfL Osnabrück,Hannover 96,0,1,0,0,A
+1576244,bundesliga_2,2026,2026-11-29,SpVgg Greuther Fürth,Arminia Bielefeld,0,0,0,0,D
+1576248,bundesliga_2,2026,2026-11-29,1. FC Magdeburg,Energie Cottbus,2,1,1,0,H
+1576243,bundesliga_2,2026,2026-11-29,Eintracht Braunschweig,VfL Wolfsburg,1,1,0,0,D

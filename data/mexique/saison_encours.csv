@@ -152,3 +152,11 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1551044,mexique,2026,2026-11-22,Tigres UANL,Club America,1,0,0,0,H
 1551045,mexique,2026,2026-11-22,Guadalajara Chivas,Cruz Azul,1,0,1,0,H
 1551046,mexique,2026,2026-11-23,Club Queretaro,Necaxa,2,2,1,1,D
+1651505,mexique,2026,2026-11-26,Toluca,Atlas,2,0,1,0,H
+1651503,mexique,2026,2026-11-26,Monterrey,Club America,0,0,0,0,D
+1651504,mexique,2026,2026-11-27,CF Pachuca,Guadalajara Chivas,2,1,0,1,H
+1651502,mexique,2026,2026-11-27,Leon,Cruz Azul,0,4,0,2,A
+1651506,mexique,2026,2026-11-29,Atlas,Toluca,2,2,2,0,D
+1651507,mexique,2026,2026-11-29,Club America,Monterrey,0,2,0,0,A
+1651509,mexique,2026,2026-11-30,Guadalajara Chivas,CF Pachuca,4,1,2,0,H
+1651508,mexique,2026,2026-11-30,Cruz Azul,Leon,2,2,0,1,D
