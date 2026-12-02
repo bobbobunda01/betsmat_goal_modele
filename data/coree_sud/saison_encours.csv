@@ -215,3 +215,9 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1647383,coree_sud,2026,2026-11-21,Incheon United,Ulsan Hyundai FC,2,1,1,0,H
 1647398,coree_sud,2026,2026-11-22,Gwangju FC,Bucheon FC 1995,4,2,1,2,H
 1647397,coree_sud,2026,2026-11-22,Gimcheon Sangmu FC,Jeju United FC,0,1,0,0,A
+1647399,coree_sud,2026,2026-11-28,FC Anyang,Jeju United FC,1,0,1,0,H
+1647384,coree_sud,2026,2026-11-28,FC Seoul,Daejeon Citizen,4,1,2,0,H
+1647400,coree_sud,2026,2026-11-28,Bucheon FC 1995,Gimcheon Sangmu FC,1,2,0,0,A
+1647401,coree_sud,2026,2026-11-28,Pohang Steelers,Gwangju FC,2,4,2,2,A
+1647385,coree_sud,2026,2026-11-29,Ulsan Hyundai FC,Jeonbuk Motors,1,2,0,0,A
+1647386,coree_sud,2026,2026-11-29,Incheon United,Gangwon FC,1,4,0,1,A

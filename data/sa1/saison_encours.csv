@@ -119,3 +119,13 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1550197,Serie A,2026,2026-11-22,AC Milan,Frosinone,5,1,2,1,H
 1550198,Serie A,2026,2026-11-22,Atalanta,Inter,4,4,1,2,D
 1550203,Serie A,2026,2026-11-23,Monza,Fiorentina,3,0,1,0,H
+1550216,Serie A,2026,2026-11-27,Venezia,Bologna,0,0,0,0,D
+1550210,Serie A,2026,2026-11-28,Frosinone,Parma,3,0,0,0,H
+1550214,Serie A,2026,2026-11-28,Torino,Lazio,1,2,0,2,A
+1550211,Serie A,2026,2026-11-28,Inter,Genoa,4,0,3,0,H
+1550215,Serie A,2026,2026-11-29,Udinese,Fiorentina,1,0,1,0,H
+1550213,Serie A,2026,2026-11-29,Sassuolo,Napoli,0,0,0,0,D
+1550207,Serie A,2026,2026-11-29,AS Roma,Monza,4,0,3,0,H
+1550209,Serie A,2026,2026-11-29,Como,Juventus,3,0,1,0,H
+1550212,Serie A,2026,2026-11-30,Lecce,Atalanta,1,2,1,2,A
+1550208,Serie A,2026,2026-11-30,Cagliari,AC Milan,0,1,0,1,A

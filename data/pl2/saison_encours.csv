@@ -199,3 +199,19 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1563277,Championship,2026,2026-11-24,Charlton,Lincoln,4,0,2,0,H
 1563280,Championship,2026,2026-11-24,Portsmouth,West Ham,1,0,1,0,H
 1563282,Championship,2026,2026-11-24,Wolves,Derby,3,0,1,0,H
+1563286,Championship,2026,2026-11-25,Watford,Blackburn,0,1,0,0,A
+1563284,Championship,2026,2026-11-25,Burnley,Birmingham,0,2,0,1,A
+1563283,Championship,2026,2026-11-25,Bolton,West Brom,1,3,0,1,A
+1563285,Championship,2026,2026-11-25,Stoke City,Millwall,2,1,2,0,H
+1563294,Championship,2026,2026-11-27,Southampton,Middlesbrough,2,0,0,0,H
+1563292,Championship,2026,2026-11-28,Preston,Norwich,1,1,0,0,D
+1563288,Championship,2026,2026-11-28,Blackburn,Charlton,1,0,0,0,H
+1563290,Championship,2026,2026-11-28,Lincoln,Wolves,0,0,0,0,D
+1563297,Championship,2026,2026-11-28,West Ham,Stoke City,1,0,0,0,H
+1563287,Championship,2026,2026-11-28,Birmingham,Bolton,2,4,1,1,A
+1563291,Championship,2026,2026-11-28,Millwall,Burnley,0,1,0,0,A
+1563296,Championship,2026,2026-11-28,West Brom,Bristol City,1,0,0,0,H
+1563289,Championship,2026,2026-11-28,Derby,Watford,0,0,0,0,D
+1563293,Championship,2026,2026-11-28,QPR,Sheffield Utd,1,1,0,1,D
+1563298,Championship,2026,2026-11-28,Wrexham,Portsmouth,1,0,1,0,H
+1563295,Championship,2026,2026-11-29,Swansea,Cardiff,3,0,1,0,H

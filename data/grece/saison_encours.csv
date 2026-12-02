@@ -75,3 +75,10 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1593362,Grece,2026,2026-11-22,Olympiakos Piraeus,Iraklis 1908,6,2,2,2,H
 1593365,Grece,2026,2026-11-22,PAOK,Kifisia,4,0,1,0,H
 1593359,Grece,2026,2026-11-23,Asteras Tripolis,Aris Thessalonikis,0,1,0,0,A
+1593372,Grece,2026,2026-11-28,Volos NFC,Asteras Tripolis,0,0,0,0,D
+1593369,Grece,2026,2026-11-28,Iraklis 1908,Panetolikos,3,0,1,0,H
+1593370,Grece,2026,2026-11-28,Kifisia,Kalamata,2,2,1,1,D
+1593368,Grece,2026,2026-11-29,Atromitos,Panathinaikos,0,4,0,1,A
+1593371,Grece,2026,2026-11-29,OFI,Levadiakos,1,0,0,0,H
+1593367,Grece,2026,2026-11-29,Aris Thessalonikis,Olympiakos Piraeus,0,2,0,0,A
+1593366,Grece,2026,2026-11-29,AEK Athens FC,PAOK,3,2,1,0,H
