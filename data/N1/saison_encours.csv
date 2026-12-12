@@ -125,3 +125,11 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1552237,Neerdeland,2026,2026-11-29,Feyenoord,Ajax,1,1,1,1,D
 1552242,Neerdeland,2026,2026-11-29,PEC Zwolle,AZ Alkmaar,1,1,1,0,D
 1552239,Neerdeland,2026,2026-11-29,NEC Nijmegen,Twente,0,1,0,1,A
+1552250,Neerdeland,2026,2026-12-04,Telstar,Groningen,1,1,0,1,D
+1552251,Neerdeland,2026,2026-12-05,Willem II,Feyenoord,1,0,1,0,H
+1552249,Neerdeland,2026,2026-12-05,Sparta Rotterdam,NEC Nijmegen,0,3,0,3,A
+1552244,Neerdeland,2026,2026-12-05,AZ Alkmaar,PSV Eindhoven,1,2,0,1,A
+1552248,Neerdeland,2026,2026-12-05,Fortuna Sittard,PEC Zwolle,0,0,0,0,D
+1552247,Neerdeland,2026,2026-12-06,Heerenveen,Cambuur,2,1,0,0,H
+1552243,Neerdeland,2026,2026-12-06,Ajax,Utrecht,4,0,2,0,H
+1552246,Neerdeland,2026,2026-12-06,GO Ahead Eagles,Twente,3,2,1,0,H

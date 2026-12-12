@@ -116,3 +116,17 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1552538,france_league_2,2026,2026-11-21,Reims,Saint Etienne,0,1,0,0,A
 1552536,france_league_2,2026,2026-11-23,Nantes,Grenoble,1,0,0,0,H
 1552539,france_league_2,2026,2026-11-23,Sochaux,Dunkerque,2,3,1,1,A
+1552546,france_league_2,2026,2026-12-04,Montpellier,Nantes,1,1,0,1,D
+1552543,france_league_2,2026,2026-12-04,Dijon,Sochaux,0,0,0,0,D
+1552542,france_league_2,2026,2026-12-04,Clermont Foot,Metz,0,3,0,1,A
+1552545,france_league_2,2026,2026-12-04,Grenoble,Guingamp,1,2,1,2,A
+1552541,france_league_2,2026,2026-12-04,Boulogne,PAU,4,3,3,2,H
+1552540,france_league_2,2026,2026-12-04,Annecy,Laval,3,3,1,1,D
+1552544,france_league_2,2026,2026-12-05,Dunkerque,RED Star FC 93,3,2,0,2,H
+1552548,france_league_2,2026,2026-12-05,Saint Etienne,Nancy,0,0,0,0,D
+1552547,france_league_2,2026,2026-12-07,Rodez,Reims,0,1,0,1,A
+1552554,france_league_2,2026,2026-12-11,Nantes,Annecy,2,2,2,2,D
+1552550,france_league_2,2026,2026-12-11,Guingamp,Dijon,0,1,0,0,A
+1552553,france_league_2,2026,2026-12-11,Nancy,Clermont Foot,1,1,0,0,D
+1552551,france_league_2,2026,2026-12-11,Laval,Dunkerque,2,4,2,0,A
+1552549,france_league_2,2026,2026-12-11,Boulogne,Rodez,3,2,2,1,H

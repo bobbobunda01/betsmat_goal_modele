@@ -496,3 +496,5 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1649568,Argentine_league_1,2026,2026-11-23,Instituto Cordoba,Huracan,2,1,2,0,H
 1649565,Argentine_league_1,2026,2026-11-26,Boca Juniors,Independ. Rivadavia,2,0,1,0,H
 1651630,Argentine_league_1,2026,2026-11-29,Instituto Cordoba,River Plate,0,1,0,1,A
+1653410,Argentine_league_1,2026,2026-12-06,River Plate,Independiente,6,1,2,0,H
+1653411,Argentine_league_1,2026,2026-12-07,Rosario Central,Boca Juniors,2,0,1,0,H

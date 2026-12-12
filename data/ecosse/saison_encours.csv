@@ -88,3 +88,15 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1556713,ecosse,2026,2026-11-28,Dundee Utd,ST Johnstone,2,7,1,4,A
 1556715,ecosse,2026,2026-11-28,Motherwell,Hibernian,3,0,2,0,H
 1556714,ecosse,2026,2026-11-29,Heart Of Midlothian,Celtic,3,1,0,0,H
+1556721,ecosse,2026,2026-12-02,Kilmarnock,Hibernian,1,2,0,0,A
+1556718,ecosse,2026,2026-12-02,Dundee,Celtic,1,3,1,1,A
+1556720,ecosse,2026,2026-12-02,Heart Of Midlothian,Aberdeen,4,1,3,1,H
+1556722,ecosse,2026,2026-12-02,Rangers,Dundee Utd,3,0,1,0,H
+1556723,ecosse,2026,2026-12-02,ST Johnstone,ST Mirren,1,4,0,2,A
+1556719,ecosse,2026,2026-12-02,Falkirk,Motherwell,1,1,0,0,D
+1556725,ecosse,2026,2026-12-05,Celtic,ST Johnstone,5,1,0,0,H
+1556724,ecosse,2026,2026-12-05,Aberdeen,Dundee Utd,1,2,1,0,A
+1556726,ecosse,2026,2026-12-05,Dundee,Falkirk,1,0,0,0,H
+1556728,ecosse,2026,2026-12-05,Motherwell,Kilmarnock,0,1,0,1,A
+1556729,ecosse,2026,2026-12-05,ST Mirren,Heart Of Midlothian,0,5,0,1,A
+1556727,ecosse,2026,2026-12-07,Hibernian,Rangers,1,2,0,1,A
