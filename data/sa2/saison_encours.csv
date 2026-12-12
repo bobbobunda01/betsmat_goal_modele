@@ -139,3 +139,23 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1601631,serie_B,2026,2026-11-29,Sampdoria,Cremonese,1,2,0,1,A
 1601623,serie_B,2026,2026-11-29,Arezzo,Pisa,1,0,1,0,H
 1601626,serie_B,2026,2026-11-30,Catanzaro,Avellino,2,1,2,0,H
+1601641,serie_B,2026,2026-12-04,Pisa,Sampdoria,2,0,0,0,H
+1601634,serie_B,2026,2026-12-05,Cesena,Carrarese,0,2,0,2,A
+1601639,serie_B,2026,2026-12-05,Modena,Arezzo,3,0,1,0,H
+1601638,serie_B,2026,2026-12-05,Mantova,Ascoli,2,2,2,2,D
+1601640,serie_B,2026,2026-12-05,Padova,Vicenza Virtus,1,1,0,1,D
+1601637,serie_B,2026,2026-12-05,Juve Stabia,Benevento,2,1,0,0,H
+1601635,serie_B,2026,2026-12-06,Cremonese,Catanzaro,1,1,0,0,D
+1601633,serie_B,2026,2026-12-06,Avellino,Sudtirol,1,1,0,0,D
+1601642,serie_B,2026,2026-12-06,Hellas Verona,Palermo,2,2,0,1,D
+1601636,serie_B,2026,2026-12-06,Virtus Entella,Empoli,1,1,0,0,D
+1601645,serie_B,2026,2026-12-08,Benevento,Padova,3,1,1,1,H
+1601646,serie_B,2026,2026-12-08,Carrarese,Pisa,2,0,0,0,H
+1601649,serie_B,2026,2026-12-08,Vicenza Virtus,Mantova,1,4,0,4,A
+1601644,serie_B,2026,2026-12-08,Ascoli,Juve Stabia,3,3,1,1,D
+1601651,serie_B,2026,2026-12-08,Sampdoria,Modena,1,0,0,0,H
+1601652,serie_B,2026,2026-12-09,Hellas Verona,Avellino,1,0,1,0,H
+1601648,serie_B,2026,2026-12-09,Empoli,Sudtirol,0,2,0,0,A
+1601650,serie_B,2026,2026-12-09,Palermo,Cremonese,2,2,1,1,D
+1601643,serie_B,2026,2026-12-09,Arezzo,Cesena,2,1,1,1,H
+1601647,serie_B,2026,2026-12-09,Catanzaro,Virtus Entella,3,1,0,0,H

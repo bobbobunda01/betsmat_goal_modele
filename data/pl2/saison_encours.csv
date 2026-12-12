@@ -215,3 +215,28 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1563293,Championship,2026,2026-11-28,QPR,Sheffield Utd,1,1,0,1,D
 1563298,Championship,2026,2026-11-28,Wrexham,Portsmouth,1,0,1,0,H
 1563295,Championship,2026,2026-11-29,Swansea,Cardiff,3,0,1,0,H
+1563307,Championship,2026,2026-12-04,Sheffield Utd,West Ham,1,1,1,0,D
+1563309,Championship,2026,2026-12-05,Watford,Millwall,1,2,1,0,A
+1563300,Championship,2026,2026-12-05,Bristol City,Swansea,2,4,1,2,A
+1563299,Championship,2026,2026-12-05,Bolton,Blackburn,3,1,3,0,H
+1563304,Championship,2026,2026-12-05,Middlesbrough,Derby,1,1,0,1,D
+1563310,Championship,2026,2026-12-05,Wolves,Southampton,4,1,2,0,H
+1563302,Championship,2026,2026-12-05,Cardiff,Lincoln,3,2,3,0,H
+1563305,Championship,2026,2026-12-05,Norwich,Wrexham,1,1,0,0,D
+1563308,Championship,2026,2026-12-05,Stoke City,QPR,1,0,1,0,H
+1563303,Championship,2026,2026-12-05,Charlton,Birmingham,2,1,1,1,H
+1563306,Championship,2026,2026-12-05,Portsmouth,West Brom,0,2,0,1,A
+1563301,Championship,2026,2026-12-06,Burnley,Preston,1,1,1,0,D
+1563313,Championship,2026,2026-12-08,Millwall,Sheffield Utd,2,2,1,0,D
+1563316,Championship,2026,2026-12-08,West Brom,Cardiff,1,1,1,0,D
+1563312,Championship,2026,2026-12-08,Blackburn,Norwich,2,2,0,1,D
+1563314,Championship,2026,2026-12-08,QPR,Wolves,0,1,0,0,A
+1563315,Championship,2026,2026-12-08,Swansea,Bolton,1,2,0,1,A
+1563318,Championship,2026,2026-12-08,Wrexham,Charlton,2,0,0,0,H
+1563317,Championship,2026,2026-12-08,West Ham,Middlesbrough,0,2,0,1,A
+1563311,Championship,2026,2026-12-08,Birmingham,Watford,3,3,2,0,D
+1563321,Championship,2026,2026-12-09,Preston,Portsmouth,0,1,0,0,A
+1563319,Championship,2026,2026-12-09,Derby,Bristol City,3,0,1,0,H
+1563320,Championship,2026,2026-12-09,Lincoln,Stoke City,2,0,2,0,H
+1563322,Championship,2026,2026-12-09,Southampton,Burnley,1,1,0,0,D
+1563324,Championship,2026,2026-12-11,Bolton,Wrexham,1,0,1,0,H
