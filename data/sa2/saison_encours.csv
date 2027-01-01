@@ -159,3 +159,33 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1601650,serie_B,2026,2026-12-09,Palermo,Cremonese,2,2,1,1,D
 1601643,serie_B,2026,2026-12-09,Arezzo,Cesena,2,1,1,1,H
 1601647,serie_B,2026,2026-12-09,Catanzaro,Virtus Entella,3,1,0,0,H
+1601660,serie_B,2026,2026-12-12,Pisa,Ascoli,1,1,1,1,D
+1601657,serie_B,2026,2026-12-12,Juve Stabia,Padova,2,1,1,1,H
+1601658,serie_B,2026,2026-12-12,Mantova,Benevento,1,1,0,0,D
+1601654,serie_B,2026,2026-12-12,Cesena,Palermo,0,1,0,0,A
+1601661,serie_B,2026,2026-12-12,Sampdoria,Vicenza Virtus,2,1,1,0,H
+1601655,serie_B,2026,2026-12-13,Cremonese,Carrarese,2,2,1,0,D
+1601656,serie_B,2026,2026-12-13,Virtus Entella,Arezzo,0,1,0,0,A
+1601662,serie_B,2026,2026-12-13,Sudtirol,Hellas Verona,1,0,1,0,H
+1601653,serie_B,2026,2026-12-13,Avellino,Empoli,4,3,1,1,H
+1601659,serie_B,2026,2026-12-13,Modena,Catanzaro,1,0,1,0,H
+1601672,serie_B,2026,2026-12-18,Hellas Verona,Cremonese,2,2,0,1,D
+1601664,serie_B,2026,2026-12-19,Benevento,Pisa,4,1,2,1,H
+1601668,serie_B,2026,2026-12-19,Juve Stabia,Mantova,1,2,1,0,A
+1601670,serie_B,2026,2026-12-19,Padova,Cesena,2,0,2,0,H
+1601665,serie_B,2026,2026-12-19,Carrarese,Avellino,1,1,1,0,D
+1601669,serie_B,2026,2026-12-19,Vicenza Virtus,Sudtirol,0,1,0,0,A
+1601667,serie_B,2026,2026-12-19,Empoli,Sampdoria,2,0,1,0,H
+1601663,serie_B,2026,2026-12-19,Ascoli,Modena,0,2,0,2,A
+1601666,serie_B,2026,2026-12-20,Catanzaro,Arezzo,1,1,0,1,D
+1601671,serie_B,2026,2026-12-20,Palermo,Virtus Entella,5,0,3,0,H
+1601674,serie_B,2026,2026-12-26,Avellino,Juve Stabia,6,0,3,0,H
+1601680,serie_B,2026,2026-12-27,Modena,Palermo,1,1,0,1,D
+1601677,serie_B,2026,2026-12-27,Cremonese,Ascoli,1,1,0,0,D
+1601678,serie_B,2026,2026-12-27,Virtus Entella,Benevento,1,0,1,0,H
+1601673,serie_B,2026,2026-12-27,Arezzo,Vicenza Virtus,1,1,1,1,D
+1601682,serie_B,2026,2026-12-27,Sudtirol,Carrarese,0,3,0,2,A
+1601675,serie_B,2026,2026-12-27,Catanzaro,Empoli,0,0,0,0,D
+1601679,serie_B,2026,2026-12-27,Mantova,Padova,1,0,0,0,H
+1601676,serie_B,2026,2026-12-27,Cesena,Pisa,2,0,1,0,H
+1601681,serie_B,2026,2026-12-27,Sampdoria,Hellas Verona,2,3,1,0,A

@@ -117,3 +117,11 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1552842,Ligue 1,2026,2026-12-06,Rennes,Stade Brestois 29,4,3,2,1,H
 1552839,Ligue 1,2026,2026-12-06,Marseille,Nice,1,0,0,0,H
 1552847,Ligue 1,2026,2026-12-11,Auxerre,Toulouse,1,1,0,0,D
+1552852,Ligue 1,2026,2026-12-12,Paris Saint Germain,Paris FC,2,0,2,0,H
+1552846,Ligue 1,2026,2026-12-12,Angers,Strasbourg,1,0,1,0,H
+1552851,Ligue 1,2026,2026-12-12,Nice,Lens,1,2,0,1,A
+1552848,Ligue 1,2026,2026-12-12,Stade Brestois 29,Estac Troyes,0,1,0,0,A
+1552849,Ligue 1,2026,2026-12-12,Le Havre,Le Mans,2,0,1,0,H
+1552850,Ligue 1,2026,2026-12-13,Lorient,Lille,2,0,0,0,H
+1552853,Ligue 1,2026,2026-12-13,Rennes,Monaco,4,2,2,1,H
+1552854,Ligue 1,2026,2026-12-13,Lyon,Marseille,1,2,1,2,A

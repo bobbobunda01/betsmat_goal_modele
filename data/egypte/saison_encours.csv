@@ -99,3 +99,33 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1612296,egypte,2026,2026-12-10,Asyut Petrol,Masr,0,2,0,1,A
 1612298,egypte,2026,2026-12-10,Ghazl El Mehalla,Al Ahly,1,2,1,1,A
 1612297,egypte,2026,2026-12-10,Abu Qair Semad,Smouha SC,1,0,0,0,H
+1612299,egypte,2026,2026-12-14,Smouha SC,Zamalek SC,1,0,0,0,H
+1612301,egypte,2026,2026-12-14,Masr,Petrojet,5,2,1,1,H
+1612300,egypte,2026,2026-12-14,Pyramids FC,National Bank of Egypt,2,0,1,0,H
+1612302,egypte,2026,2026-12-14,Al Ahly,Asyut Petrol,4,1,1,0,H
+1612303,egypte,2026,2026-12-15,El Gouna FC,Abu Qair Semad,1,1,1,0,D
+1612305,egypte,2026,2026-12-15,Wadi Degla,Ceramica Cleopatra,1,1,0,0,D
+1612304,egypte,2026,2026-12-15,Olympic El Qanah,Al Ittihad,0,2,0,1,A
+1612306,egypte,2026,2026-12-16,El Mokawloon,Future FC,1,3,1,0,A
+1612307,egypte,2026,2026-12-16,AL Masry,Ghazl El Mehalla,2,2,0,2,D
+1612308,egypte,2026,2026-12-16,Enppi,El Geish,1,0,0,0,H
+1612309,egypte,2026,2026-12-22,Abu Qair Semad,Wadi Degla,0,0,0,0,D
+1612310,egypte,2026,2026-12-22,Asyut Petrol,Enppi,1,2,0,0,A
+1612311,egypte,2026,2026-12-22,Ghazl El Mehalla,El Mokawloon,1,1,0,0,D
+1612312,egypte,2026,2026-12-22,National Bank of Egypt,Olympic El Qanah,2,2,1,0,D
+1612313,egypte,2026,2026-12-23,AL Masry,El Gouna FC,5,2,2,0,H
+1612315,egypte,2026,2026-12-23,Zamalek SC,El Geish,1,0,1,0,H
+1612314,egypte,2026,2026-12-23,Smouha SC,Pyramids FC,0,0,0,0,D
+1612316,egypte,2026,2026-12-24,Al Ittihad,Masr,2,0,0,0,H
+1612318,egypte,2026,2026-12-24,Petrojet,Future FC,0,1,0,1,A
+1612317,egypte,2026,2026-12-24,Ceramica Cleopatra,Al Ahly,2,2,2,0,D
+1612320,egypte,2026,2026-12-27,Enppi,National Bank of Egypt,1,0,1,0,H
+1612324,egypte,2026,2026-12-27,Pyramids FC,Zamalek SC,1,0,1,0,H
+1612319,egypte,2026,2026-12-28,El Gouna FC,Ghazl El Mehalla,0,1,0,1,A
+1612322,egypte,2026,2026-12-28,El Mokawloon,Abu Qair Semad,1,0,0,0,H
+1612327,egypte,2026,2026-12-28,Al Ahly,Al Ittihad,3,0,1,0,H
+1612325,egypte,2026,2026-12-28,Olympic El Qanah,Petrojet,0,0,0,0,D
+1612328,egypte,2026,2026-12-29,El Geish,Ceramica Cleopatra,1,1,0,0,D
+1612326,egypte,2026,2026-12-29,Wadi Degla,Asyut Petrol,1,1,1,1,D
+1612323,egypte,2026,2026-12-29,Masr,Smouha SC,1,0,0,0,H
+1612321,egypte,2026,2026-12-29,Future FC,AL Masry,0,0,0,0,D

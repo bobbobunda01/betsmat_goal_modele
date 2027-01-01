@@ -116,3 +116,27 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1575558,Portugais,2026,2026-12-06,Famalicao,Academico Viseu,3,1,1,0,H
 1575554,Portugais,2026,2026-12-07,Alverca,Moreirense,4,2,2,0,H
 1575563,Portugais,2026,2026-12-11,Academico Viseu,Arouca,1,1,0,1,D
+1575566,Portugais,2026,2026-12-12,Estoril,Santa Clara,2,0,1,0,H
+1575569,Portugais,2026,2026-12-12,Maritimo,Rio Ave,1,2,0,1,A
+1575568,Portugais,2026,2026-12-12,GIL Vicente,Sporting CP,0,4,0,0,A
+1575570,Portugais,2026,2026-12-13,Moreirense,Famalicao,2,2,2,1,D
+1575565,Portugais,2026,2026-12-13,Casa Pia,Nacional,0,1,0,1,A
+1575571,Portugais,2026,2026-12-13,Vitória SC,Alverca,2,1,2,0,H
+1575567,Portugais,2026,2026-12-13,FC Porto,Estrela,3,2,1,1,H
+1575564,Portugais,2026,2026-12-14,Benfica,SC Braga,3,2,1,0,H
+1575572,Portugais,2026,2026-12-19,Alverca,GIL Vicente,0,1,0,0,A
+1575573,Portugais,2026,2026-12-19,Arouca,Casa Pia,1,1,1,1,D
+1575577,Portugais,2026,2026-12-20,Nacional,Moreirense,1,1,0,1,D
+1575575,Portugais,2026,2026-12-20,Estrela,Maritimo,1,1,0,1,D
+1575579,Portugais,2026,2026-12-20,Santa Clara,Vitória SC,1,1,0,0,D
+1575578,Portugais,2026,2026-12-21,Rio Ave,Benfica,2,5,1,2,A
+1575576,Portugais,2026,2026-12-21,Famalicao,FC Porto,3,4,1,3,A
+1575574,Portugais,2026,2026-12-22,SC Braga,Academico Viseu,3,2,1,0,H
+1575580,Portugais,2026,2026-12-22,Sporting CP,Estoril,3,1,0,1,H
+1575588,Portugais,2026,2026-12-27,Santa Clara,Estrela,4,0,1,0,H
+1575586,Portugais,2026,2026-12-28,Maritimo,SC Braga,0,2,0,0,A
+1575585,Portugais,2026,2026-12-28,GIL Vicente,Arouca,1,1,1,1,D
+1575584,Portugais,2026,2026-12-28,FC Porto,Nacional,3,1,2,1,H
+1575582,Portugais,2026,2026-12-29,Casa Pia,Famalicao,2,2,1,1,D
+1575581,Portugais,2026,2026-12-29,Benfica,Sporting CP,3,1,2,1,H
+1575583,Portugais,2026,2026-12-30,Estoril,Alverca,1,1,1,0,D
