@@ -240,3 +240,61 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1563320,Championship,2026,2026-12-09,Lincoln,Stoke City,2,0,2,0,H
 1563322,Championship,2026,2026-12-09,Southampton,Burnley,1,1,0,0,D
 1563324,Championship,2026,2026-12-11,Bolton,Wrexham,1,0,1,0,H
+1563329,Championship,2026,2026-12-12,Preston,Middlesbrough,1,3,0,1,A
+1563330,Championship,2026,2026-12-12,QPR,Watford,3,2,2,1,H
+1563332,Championship,2026,2026-12-12,Stoke City,West Brom,1,0,1,0,H
+1563334,Championship,2026,2026-12-12,Wolves,Millwall,1,1,0,0,D
+1563325,Championship,2026,2026-12-12,Cardiff,Southampton,4,1,0,0,H
+1563333,Championship,2026,2026-12-12,West Ham,Bristol City,2,0,0,0,H
+1563331,Championship,2026,2026-12-12,Sheffield Utd,Burnley,3,0,3,0,H
+1563323,Championship,2026,2026-12-12,Blackburn,Derby,0,1,0,0,A
+1563326,Championship,2026,2026-12-12,Charlton,Swansea,1,1,1,0,D
+1563328,Championship,2026,2026-12-12,Portsmouth,Birmingham,0,1,0,0,A
+1563327,Championship,2026,2026-12-13,Lincoln,Norwich,2,2,2,1,D
+1563345,Championship,2026,2026-12-18,West Brom,Sheffield Utd,2,0,1,0,H
+1563344,Championship,2026,2026-12-19,Watford,Bolton,3,2,3,1,H
+1563335,Championship,2026,2026-12-19,Birmingham,West Ham,0,2,0,1,A
+1563336,Championship,2026,2026-12-19,Bristol City,Cardiff,1,4,1,1,A
+1563340,Championship,2026,2026-12-19,Millwall,Charlton,1,1,1,1,D
+1563343,Championship,2026,2026-12-19,Swansea,Preston,1,1,1,0,D
+1563342,Championship,2026,2026-12-19,Southampton,Blackburn,3,2,1,1,H
+1563337,Championship,2026,2026-12-19,Burnley,Stoke City,3,3,0,2,D
+1563338,Championship,2026,2026-12-19,Derby,Lincoln,1,1,0,0,D
+1563339,Championship,2026,2026-12-19,Middlesbrough,Portsmouth,1,0,0,0,H
+1563341,Championship,2026,2026-12-19,Norwich,Wolves,3,1,1,1,H
+1563346,Championship,2026,2026-12-19,Wrexham,QPR,2,1,0,0,H
+1563355,Championship,2026,2026-12-26,Sheffield Utd,Middlesbrough,1,0,1,0,H
+1563348,Championship,2026,2026-12-26,Bolton,Burnley,2,1,0,0,H
+1563358,Championship,2026,2026-12-26,Wolves,Swansea,2,2,1,0,D
+1563349,Championship,2026,2026-12-26,Cardiff,Millwall,0,1,0,1,A
+1563357,Championship,2026,2026-12-26,West Ham,Norwich,1,1,1,1,D
+1563353,Championship,2026,2026-12-26,Preston,Derby,1,1,0,0,D
+1563347,Championship,2026,2026-12-26,Blackburn,Birmingham,0,2,0,1,A
+1563354,Championship,2026,2026-12-26,QPR,Bristol City,1,1,0,0,D
+1563356,Championship,2026,2026-12-26,Stoke City,Wrexham,1,2,0,2,A
+1563350,Championship,2026,2026-12-26,Charlton,Southampton,2,1,1,1,H
+1563352,Championship,2026,2026-12-26,Portsmouth,Watford,4,4,3,1,D
+1563351,Championship,2026,2026-12-26,Lincoln,West Brom,0,0,0,0,D
+1563370,Championship,2026,2026-12-29,Wrexham,Blackburn,0,1,0,0,A
+1563368,Championship,2026,2026-12-29,Watford,Wolves,0,0,0,0,D
+1563361,Championship,2026,2026-12-29,Burnley,Lincoln,1,0,0,0,H
+1563360,Championship,2026,2026-12-29,Bristol City,Stoke City,0,3,0,0,A
+1563364,Championship,2026,2026-12-29,Millwall,Portsmouth,4,2,1,1,H
+1563369,Championship,2026,2026-12-29,West Brom,Preston,0,6,0,4,A
+1563362,Championship,2026,2026-12-29,Derby,Sheffield Utd,2,2,2,0,D
+1563363,Championship,2026,2026-12-29,Middlesbrough,Bolton,3,2,1,1,H
+1563365,Championship,2026,2026-12-29,Norwich,Charlton,1,0,1,0,H
+1563367,Championship,2026,2026-12-29,Swansea,QPR,2,2,1,1,D
+1563359,Championship,2026,2026-12-29,Birmingham,Cardiff,3,4,1,2,A
+1563366,Championship,2026,2026-12-29,Southampton,West Ham,0,3,0,0,A
+1563376,Championship,2026,2027-01-01,Millwall,Wolves,2,0,2,0,H
+1563380,Championship,2026,2027-01-01,Watford,QPR,0,1,0,1,A
+1563378,Championship,2026,2027-01-01,Southampton,Cardiff,2,1,1,0,H
+1563371,Championship,2026,2027-01-01,Birmingham,Portsmouth,2,1,0,1,H
+1563372,Championship,2026,2027-01-01,Bristol City,West Ham,1,2,0,1,A
+1563381,Championship,2026,2027-01-01,West Brom,Stoke City,1,0,0,0,H
+1563374,Championship,2026,2027-01-01,Derby,Blackburn,1,1,0,1,D
+1563375,Championship,2026,2027-01-01,Middlesbrough,Preston,7,1,4,0,H
+1563377,Championship,2026,2027-01-01,Norwich,Lincoln,3,0,1,0,H
+1563379,Championship,2026,2027-01-01,Swansea,Charlton,3,1,3,1,H
+1563382,Championship,2026,2027-01-01,Wrexham,Bolton,1,2,0,1,A

@@ -187,3 +187,24 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1570006,secunda,2026,2026-12-09,Castellón,Eibar,2,0,2,0,H
 1570003,secunda,2026,2026-12-09,FC Andorra,Mallorca,1,0,1,0,H
 1570058,secunda,2026,2026-12-11,Almeria,Albacete,3,3,2,1,D
+1570065,secunda,2026,2026-12-12,Leganes,AD Ceuta FC,3,3,1,1,D
+1570059,secunda,2026,2026-12-12,Cadiz,Sabadell,2,2,2,0,D
+1570067,secunda,2026,2026-12-12,Oviedo,Real Sociedad II,2,1,1,0,H
+1570064,secunda,2026,2026-12-12,Las Palmas,Celta de Vigo II,1,1,0,0,D
+1570061,secunda,2026,2026-12-13,Eibar,Sporting Gijon,0,0,0,0,D
+1570063,secunda,2026,2026-12-13,Granada CF,Girona,0,0,0,0,D
+1570060,secunda,2026,2026-12-13,Cordoba,Castellón,1,4,1,1,A
+1570066,secunda,2026,2026-12-13,Mallorca,Burgos,1,0,1,0,H
+1570068,secunda,2026,2026-12-13,Valladolid,Tenerife,2,1,2,0,H
+1570062,secunda,2026,2026-12-14,Eldense,FC Andorra,1,2,1,1,A
+1570078,secunda,2026,2026-12-19,Sabadell,Las Palmas,2,1,0,0,H
+1570075,secunda,2026,2026-12-19,AD Ceuta FC,Eibar,0,2,0,1,A
+1570072,secunda,2026,2026-12-19,Burgos,Girona,3,1,0,1,H
+1570077,secunda,2026,2026-12-19,Real Sociedad II,Cordoba,2,2,1,2,D
+1570070,secunda,2026,2026-12-19,Almeria,Valladolid,1,3,0,3,A
+1570069,secunda,2026,2026-12-20,Albacete,Mallorca,1,1,0,1,D
+1570079,secunda,2026,2026-12-20,Tenerife,Oviedo,0,0,0,0,D
+1570076,secunda,2026,2026-12-20,Sporting Gijon,Leganes,3,0,2,0,H
+1570071,secunda,2026,2026-12-20,FC Andorra,Cadiz,1,0,0,0,H
+1570073,secunda,2026,2026-12-20,Castellón,Granada CF,1,0,0,0,H
+1570074,secunda,2026,2026-12-21,Celta de Vigo II,Eldense,1,3,1,2,A

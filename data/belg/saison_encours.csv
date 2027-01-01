@@ -117,3 +117,29 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1558695,Belgique,2026,2026-11-29,Standard Liege,Club Brugge KV,3,1,1,0,H
 1558694,Belgique,2026,2026-11-29,Union St. Gilloise,Gent,3,1,1,0,H
 1558701,Belgique,2026,2026-12-11,Genk,OH Leuven,0,2,0,0,A
+1558703,Belgique,2026,2026-12-12,Kortrijk,Lommel United,1,1,0,1,D
+1558705,Belgique,2026,2026-12-12,RAAL La Louvière,Antwerp,2,2,1,0,D
+1558706,Belgique,2026,2026-12-12,Zulte Waregem,Standard Liege,4,2,3,1,H
+1558699,Belgique,2026,2026-12-12,SK Beveren,Cercle Brugge,3,0,1,0,H
+1558698,Belgique,2026,2026-12-13,Anderlecht,Charleroi,3,0,0,0,H
+1558700,Belgique,2026,2026-12-13,Club Brugge KV,KVC Westerlo,2,1,2,0,H
+1558704,Belgique,2026,2026-12-13,KV Mechelen,Union St. Gilloise,0,4,0,2,A
+1558702,Belgique,2026,2026-12-13,Gent,St. Truiden,2,2,0,1,D
+1558707,Belgique,2026,2026-12-18,Antwerp,OH Leuven,1,0,1,0,H
+1558708,Belgique,2026,2026-12-19,SK Beveren,KV Mechelen,1,1,0,1,D
+1558709,Belgique,2026,2026-12-19,Cercle Brugge,Zulte Waregem,3,3,1,1,D
+1558711,Belgique,2026,2026-12-19,Lommel United,RAAL La Louvière,3,3,1,1,D
+1558710,Belgique,2026,2026-12-19,Charleroi,Genk,2,3,1,1,A
+1558713,Belgique,2026,2026-12-20,Standard Liege,Anderlecht,0,2,0,1,A
+1558714,Belgique,2026,2026-12-20,St. Truiden,Kortrijk,5,1,2,0,H
+1558712,Belgique,2026,2026-12-20,Union St. Gilloise,Club Brugge KV,2,2,2,1,D
+1558715,Belgique,2026,2026-12-20,KVC Westerlo,Gent,3,2,2,0,H
+1558717,Belgique,2026,2026-12-26,Club Brugge KV,Charleroi,2,2,1,0,D
+1558720,Belgique,2026,2026-12-26,Kortrijk,Cercle Brugge,0,1,0,0,A
+1558722,Belgique,2026,2026-12-26,OH Leuven,KVC Westerlo,0,0,0,0,D
+1558724,Belgique,2026,2026-12-26,Standard Liege,Union St. Gilloise,0,3,0,0,A
+1558723,Belgique,2026,2026-12-26,RAAL La Louvière,SK Beveren,0,1,0,0,A
+1558716,Belgique,2026,2026-12-27,Anderlecht,St. Truiden,2,2,2,1,D
+1558718,Belgique,2026,2026-12-27,Genk,Lommel United,0,1,0,0,A
+1558719,Belgique,2026,2026-12-27,Gent,Antwerp,3,0,1,0,H
+1558721,Belgique,2026,2026-12-27,KV Mechelen,Zulte Waregem,2,1,0,0,H

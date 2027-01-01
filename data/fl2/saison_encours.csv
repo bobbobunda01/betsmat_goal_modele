@@ -130,3 +130,7 @@ fixture_id,league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FTR
 1552553,france_league_2,2026,2026-12-11,Nancy,Clermont Foot,1,1,0,0,D
 1552551,france_league_2,2026,2026-12-11,Laval,Dunkerque,2,4,2,0,A
 1552549,france_league_2,2026,2026-12-11,Boulogne,Rodez,3,2,2,1,H
+1552556,france_league_2,2026,2026-12-12,RED Star FC 93,Grenoble,1,0,0,0,H
+1552555,france_league_2,2026,2026-12-12,PAU,Saint Etienne,3,3,1,2,D
+1552552,france_league_2,2026,2026-12-12,Metz,Reims,1,2,1,1,A
+1552557,france_league_2,2026,2026-12-14,Sochaux,Montpellier,0,0,0,0,D
